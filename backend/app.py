@@ -252,12 +252,12 @@ def get_data_summary():
             }
         })
         
-    except Exception as e:
-        return jsonify({
-            'success': False,
-            'error': str(e),
-            'type': type(e).__name__
-        }), 500
+    # except Exception as e:
+    #     return jsonify({
+    #         'success': False,
+    #         'error': str(e),
+    #         'type': type(e).__name__
+    #     }), 500
 
 
 if __name__ == '__main__':
